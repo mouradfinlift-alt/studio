@@ -7,8 +7,8 @@ import { Star } from "lucide-react";
 const testimonials = [
   {
     quote: "Grâce à FINLIFT, notre immeuble bénéficie d'ascenseurs modernes et fiables. Le service est impeccable !",
-    name: "Nabil promoteur Tiaret",
-    company: "Syndic de Copropriété 'Le Prestige'",
+    name: "Nabil D.",
+    company: "Promoteur Tiaret",
   },
   {
     quote: "La modernisation de notre monte-charge a transformé notre logistique. Une équipe professionnelle et efficace.",
