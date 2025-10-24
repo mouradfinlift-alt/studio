@@ -21,7 +21,7 @@ export function Hero() {
       <div className="absolute inset-0 bg-black/40" />
       <div className="relative z-10 container mx-auto px-4 md:px-6 text-center space-y-8">
         <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight drop-shadow-md">
-          Qualité supérieure et innovation dans chaque ascension
+          L'Excellence en Mouvement
         </h1>
         <p className="max-w-3xl mx-auto text-lg md:text-xl text-white drop-shadow-sm">
           Chez FINLIFT, nous construisons le futur de la mobilité verticale. Votre partenaire de confiance pour des ascenseurs sûrs, efficaces et innovants.
