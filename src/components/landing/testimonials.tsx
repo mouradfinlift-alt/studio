@@ -1,6 +1,7 @@
+"use client";
+
 import { Card, CardContent } from "@/components/ui/card";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Star } from "lucide-react";
 
 const testimonials = [
@@ -8,13 +9,11 @@ const testimonials = [
     quote: "Grâce à FINLIFT, notre immeuble bénéficie d'ascenseurs modernes et fiables. Le service est impeccable !",
     name: "Jean Dupont",
     company: "Syndic de Copropriété 'Le Prestige'",
-    imageId: "testimonial-client-1"
   },
   {
     quote: "La modernisation de notre monte-charge a transformé notre logistique. Une équipe professionnelle et efficace.",
     name: "Marie Martin",
     company: "Directrice, Logistique Express",
-    imageId: "testimonial-client-2"
   },
 ];
 
@@ -30,7 +29,6 @@ export function Testimonials() {
         </div>
         <div className="grid gap-8 md:grid-cols-2 max-w-4xl mx-auto">
           {testimonials.map((testimonial) => {
-            const image = PlaceHolderImages.find(img => img.id === testimonial.imageId);
             return (
               <Card key={testimonial.name} className="p-6 flex flex-col justify-between">
                 <div>
@@ -44,12 +42,9 @@ export function Testimonials() {
                   </blockquote>
                 </div>
                 <div className="mt-6 flex items-center gap-4">
-                  {image && (
-                    <Avatar className="h-12 w-12">
-                      <AvatarImage src={image.imageUrl} alt={image.description} data-ai-hint={image.imageHint} />
+                  <Avatar className="h-12 w-12">
                       <AvatarFallback>{testimonial.name.split(' ').map(n => n[0]).join('')}</AvatarFallback>
-                    </Avatar>
-                  )}
+                  </Avatar>
                   <div>
                     <p className="font-semibold">{testimonial.name}</p>
                     <p className="text-sm text-muted-foreground">{testimonial.company}</p>
