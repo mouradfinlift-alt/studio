@@ -72,8 +72,8 @@ export function Portfolio() {
           <CarouselNext className="hidden sm:flex"/>
         </Carousel>
         <div className="text-center mt-12">
-          <Button asChild variant="outline">
-            <Link href="#" prefetch={false}>Voir toutes nos réalisations</Link>
+          <Button asChild>
+            <Link href="#contact" prefetch={false}>Devis Gratuit</Link>
           </Button>
         </div>
       </div>
