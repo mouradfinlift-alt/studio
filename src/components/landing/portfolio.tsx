@@ -9,7 +9,7 @@ const projects = [
   {
     id: "portfolio-residential",
     title: "Ascenseur Résidentiel Moderne",
-    description: "Installation d'un ascenseur privatif sur mesure dans une villa de luxe.",
+    description: "Installation d'un ascenseur sur mesure dans un immeuble",
   },
   {
     id: "portfolio-commercial",
