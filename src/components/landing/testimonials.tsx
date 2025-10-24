@@ -12,8 +12,8 @@ const testimonials = [
   },
   {
     quote: "La modernisation de notre monte-charge a transformé notre logistique. Une équipe professionnelle et efficace.",
-    name: "Walid Directeur de Banque",
-    company: "Directeur, Logistique Express",
+    name: "Walid B.",
+    company: "Directeur de Banque",
   },
 ];
 
