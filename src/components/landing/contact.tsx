@@ -75,13 +75,25 @@ export function Contact() {
                   <Phone className="w-5 h-5 flex-shrink-0" />
                   <span>028 00 60 31</span>
                 </Link>
+                <Link href="tel:+213770541341" className="flex items-center gap-3 hover:text-primary transition-colors">
+                  <Phone className="w-5 h-5 flex-shrink-0" />
+                  <span>+213 770 541 341</span>
+                </Link>
+                <Link href="tel:+213770074114" className="flex items-center gap-3 hover:text-primary transition-colors">
+                  <Phone className="w-5 h-5 flex-shrink-0" />
+                  <span>+213 770 074 114</span>
+                </Link>
+                <Link href="tel:+213770550509" className="flex items-center gap-3 hover:text-primary transition-colors">
+                  <Phone className="w-5 h-5 flex-shrink-0" />
+                  <span>+213 770 550 509</span>
+                </Link>
                 <Link href="mailto:info@finlift.dz" className="flex items-center gap-3 hover:text-primary transition-colors">
                   <Mail className="w-5 h-5 flex-shrink-0" />
                   <span>info@finlift.dz</span>
                 </Link>
                 <div className="flex items-start gap-3">
                   <MapPin className="w-5 h-5 mt-1 flex-shrink-0" />
-                  <span>Hai Driouche - Draria</span>
+                  <span>Cite Driouche Bâtiment 12 Draria - Alger</span>
                 </div>
               </div>
             </div>
