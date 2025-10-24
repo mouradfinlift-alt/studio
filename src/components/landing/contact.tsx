@@ -35,8 +35,8 @@ export function Contact() {
     {
       icon: <Phone className="h-8 w-8 text-primary" />,
       title: "Mobile",
-      value: "+213 770 541 341",
-      href: "tel:+213770541341",
+      value: "+213 770 550 509",
+      href: "tel:+213770550509",
     },
     {
       icon: <Mail className="h-8 w-8 text-primary" />,
