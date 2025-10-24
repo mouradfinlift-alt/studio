@@ -30,11 +30,11 @@ export function Testimonials() {
         <div className="grid gap-8 md:grid-cols-2 max-w-4xl mx-auto">
           {testimonials.map((testimonial) => {
             return (
-              <Card key={testimonial.name} className="p-6 flex flex-col justify-between">
+              <Card key={testimonial.name} className="p-6 flex flex-col justify-between bg-background">
                 <div>
                   <div className="flex gap-0.5 mb-2">
                     {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-5 h-5 fill-primary text-primary" />
+                      <Star key={i} className="w-5 h-5 text-chart-4 fill-chart-4" />
                     ))}
                   </div>
                   <blockquote className="text-lg leading-relaxed text-foreground/80">
