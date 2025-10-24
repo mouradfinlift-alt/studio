@@ -27,7 +27,7 @@ export function Hero() {
           Chez FINLIFT, nous construisons le futur de la mobilité verticale. Votre partenaire de confiance pour des ascenseurs sûrs, efficaces et innovants.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Button asChild size="lg" className="shadow-lg animate-pulse">
+          <Button asChild size="lg" className="shadow-lg bg-primary hover:bg-primary/90 text-primary-foreground animate-pulse font-bold">
             <Link href="#contact" prefetch={false}>Devis Gratuit</Link>
           </Button>
           <Button asChild size="lg" variant="secondary" className="shadow-lg">
