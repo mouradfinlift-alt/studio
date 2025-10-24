@@ -44,7 +44,7 @@ export function WhyUs() {
               <div className="p-4 bg-primary/10 rounded-full">
                 {reason.icon}
               </div>
-              <h3 className="font-bold text-lg">{reason.title}</h3>
+              <h3 className="font-bold text-lg text-primary">{reason.title}</h3>
               <p className="text-sm text-muted-foreground">{reason.description}</p>
             </div>
           ))}

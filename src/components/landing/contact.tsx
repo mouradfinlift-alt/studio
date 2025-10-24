@@ -57,13 +57,13 @@ export function Contact() {
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="phone">Téléphone</Label>
-                  <Input id="phone" type="tel" placeholder="+33 6 12 34 56 78" />
+                  <Input id="phone" type="tel" placeholder="028 00 60 31" />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="message">Message</Label>
                   <Textarea id="message" placeholder="Décrivez votre projet ou votre question..." required rows={5}/>
                 </div>
-                <Button type="submit" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground font-bold">Envoyer le message</Button>
+                <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-bold">Envoyer le message</Button>
               </form>
             </CardContent>
           </Card>
@@ -71,17 +71,17 @@ export function Contact() {
             <div className="space-y-4">
               <h3 className="text-2xl font-bold">Nos coordonnées</h3>
               <div className="space-y-3 text-lg">
-                <Link href="tel:+33123456789" className="flex items-center gap-3 hover:text-primary transition-colors">
+                <Link href="tel:028006031" className="flex items-center gap-3 hover:text-primary transition-colors">
                   <Phone className="w-5 h-5 flex-shrink-0" />
-                  <span>+33 1 23 45 67 89</span>
+                  <span>028 00 60 31</span>
                 </Link>
-                <Link href="mailto:contact@verticalexcellence.fr" className="flex items-center gap-3 hover:text-primary transition-colors">
+                <Link href="mailto:info@finlift.dz" className="flex items-center gap-3 hover:text-primary transition-colors">
                   <Mail className="w-5 h-5 flex-shrink-0" />
-                  <span>contact@verticalexcellence.fr</span>
+                  <span>info@finlift.dz</span>
                 </Link>
                 <div className="flex items-start gap-3">
                   <MapPin className="w-5 h-5 mt-1 flex-shrink-0" />
-                  <span>123 Rue de l'Innovation<br />75000 Paris, France</span>
+                  <span>Hai Driouche - Draria</span>
                 </div>
               </div>
             </div>
