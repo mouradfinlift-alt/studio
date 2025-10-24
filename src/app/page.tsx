@@ -7,6 +7,7 @@ import { Testimonials } from "@/components/landing/testimonials";
 import { Contact } from "@/components/landing/contact";
 import { Footer } from "@/components/landing/footer";
 import { Blog } from "@/components/landing/blog";
+import { Faq } from "@/components/landing/faq";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
         <Portfolio />
         <Blog />
         <Testimonials />
+        <Faq />
         <Contact />
       </main>
       <Footer />

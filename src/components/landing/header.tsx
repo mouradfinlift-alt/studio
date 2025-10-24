@@ -11,6 +11,7 @@ export function Header() {
     { href: "#realisations", label: "Réalisations" },
     { href: "#blog", label: "Blog" },
     { href: "#temoignages", label: "Témoignages" },
+    { href: "#faq", label: "FAQ" },
   ];
 
   const socialLinks = [
