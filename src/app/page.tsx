@@ -8,6 +8,7 @@ import { Contact } from "@/components/landing/contact";
 import { Footer } from "@/components/landing/footer";
 import { Blog } from "@/components/landing/blog";
 import { Faq } from "@/components/landing/faq";
+import { Distributor } from "@/components/landing/distributor";
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
         <Hero />
         <Services />
         <WhyUs />
+        <Distributor />
         <Portfolio />
         <Blog />
         <Testimonials />
