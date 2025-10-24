@@ -6,13 +6,10 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Mail, MapPin, Phone } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 
 export function Contact() {
-  const mapImage = PlaceHolderImages.find(img => img.id === "contact-map");
   const { toast } = useToast();
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
@@ -98,16 +95,16 @@ export function Contact() {
               </div>
             </div>
             <div className="rounded-lg overflow-hidden border shadow-lg">
-              {mapImage && (
-                <Image
-                  src={mapImage.imageUrl}
-                  width={600}
-                  height={450}
-                  alt={mapImage.description}
-                  className="w-full aspect-video object-cover"
-                  data-ai-hint={mapImage.imageHint}
-                />
-              )}
+                <iframe
+                    src="https://maps.google.com/maps?q=P263+VM%20Draria&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    width="100%"
+                    height="450"
+                    style={{ border: 0 }}
+                    allowFullScreen={false}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="FINLIFT Location"
+                ></iframe>
             </div>
           </div>
         </div>
