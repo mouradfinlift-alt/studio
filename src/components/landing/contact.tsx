@@ -29,8 +29,8 @@ export function Contact() {
     {
       icon: <Phone className="h-8 w-8 text-primary" />,
       title: "Téléphone",
-      value: "028 00 60 31",
-      href: "tel:028006031",
+      value: "+213 28 00 60 31",
+      href: "tel:+21328006031",
     },
     {
       icon: <Phone className="h-8 w-8 text-primary" />,
@@ -80,7 +80,7 @@ export function Contact() {
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="phone">Téléphone</Label>
-                  <Input id="phone" type="tel" placeholder="028 00 60 31" />
+                  <Input id="phone" type="tel" placeholder="+213 28 00 60 31" />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="message">Message</Label>
