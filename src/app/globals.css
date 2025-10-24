@@ -37,19 +37,19 @@
     --card-foreground: 0 0% 98%;
     --popover: 220 40% 10%;
     --popover-foreground: 0 0% 98%;
-    --primary: 210 40% 98%;
+    --primary: 45 90% 55%; /* Or / Jaune */
     --primary-foreground: 220 40% 10%;
     --secondary: 217 32% 20%;
     --secondary-foreground: 0 0% 98%;
     --muted: 217 32% 17%;
     --muted-foreground: 215 20% 65%;
-    --accent: 217 32% 17%;
-    --accent-foreground: 0 0% 98%;
+    --accent: 45 90% 55%; /* Or / Jaune */
+    --accent-foreground: 220 40% 10%;
     --destructive: 0 62% 30%;
     --destructive-foreground: 0 0% 98%;
     --border: 217 32% 17%;
     --input: 217 32% 17%;
-    --ring: 212 72% 58%;
+    --ring: 45 90% 55%;
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
     --chart-3: 30 80% 55%;

@@ -34,7 +34,7 @@ export function Testimonials() {
                 <div>
                   <div className="flex gap-0.5 mb-2">
                     {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-5 h-5 text-yellow-500 fill-yellow-500" />
+                      <Star key={i} className="w-5 h-5 text-yellow-400 fill-yellow-400" />
                     ))}
                   </div>
                   <blockquote className="text-lg leading-relaxed text-foreground/80">
