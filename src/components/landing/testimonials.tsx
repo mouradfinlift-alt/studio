@@ -7,13 +7,13 @@ import { Star } from "lucide-react";
 const testimonials = [
   {
     quote: "Grâce à FINLIFT, notre immeuble bénéficie d'ascenseurs modernes et fiables. Le service est impeccable !",
-    name: "Jean Dupont",
+    name: "Nabil promoteur Tiaret",
     company: "Syndic de Copropriété 'Le Prestige'",
   },
   {
     quote: "La modernisation de notre monte-charge a transformé notre logistique. Une équipe professionnelle et efficace.",
-    name: "Marie Martin",
-    company: "Directrice, Logistique Express",
+    name: "Walid Directeur de Banque",
+    company: "Directeur, Logistique Express",
   },
 ];
 
