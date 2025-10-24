@@ -13,21 +13,21 @@ const blogPosts = [
     category: "Technologie",
     title: "Les dernières innovations dans les ascenseurs connectés",
     excerpt: "Découvrez comment l'Internet des Objets (IoT) transforme la maintenance prédictive et l'expérience utilisateur.",
-    imageHint: "futuristic elevator"
+    imageId: "blog-post-1"
   },
   {
     id: "blog-post-2",
     category: "Sécurité",
     title: "Normes de sécurité 2024 : ce que vous devez savoir",
     excerpt: "Un aperçu complet des nouvelles réglementations pour garantir la sécurité et la conformité de vos installations.",
-    imageHint: "elevator mechanism"
+    imageId: "blog-post-2"
   },
   {
     id: "blog-post-luxury-design",
     category: "Design",
     title: "Tendances de design pour les cabines d'ascenseur de luxe",
     excerpt: "Inspirez-vous des dernières tendances en matière de matériaux, d'éclairage et de design pour des cabines uniques.",
-    imageHint: "luxury elevator interior"
+    imageId: "blog-post-luxury-design"
   },
 ];
 
@@ -43,17 +43,17 @@ export function Blog() {
         </div>
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto">
           {blogPosts.map((post) => {
-            const image = PlaceHolderImages.find((img) => img.id === post.id);
+            const image = PlaceHolderImages.find((img) => img.id === post.imageId);
             return (
               <Card key={post.id} className="overflow-hidden flex flex-col group hover:shadow-xl transition-shadow duration-300 bg-background">
                 {image && (
                   <div className="relative w-full h-56">
                     <Image
                       src={image.imageUrl}
-                      alt={post.title}
+                      alt={image.description}
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
-                      data-ai-hint={post.imageHint}
+                      data-ai-hint={image.imageHint}
                     />
                   </div>
                 )}
