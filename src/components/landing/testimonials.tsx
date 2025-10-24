@@ -5,7 +5,7 @@ import { Star } from "lucide-react";
 
 const testimonials = [
   {
-    quote: "Grâce à Vertical Excellence, notre immeuble bénéficie d'ascenseurs modernes et fiables. Le service est impeccable !",
+    quote: "Grâce à FINLIFT, notre immeuble bénéficie d'ascenseurs modernes et fiables. Le service est impeccable !",
     name: "Jean Dupont",
     company: "Syndic de Copropriété 'Le Prestige'",
     imageId: "testimonial-client-1"
@@ -36,7 +36,7 @@ export function Testimonials() {
                 <div>
                   <div className="flex gap-0.5 mb-2">
                     {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-5 h-5 fill-accent text-accent" />
+                      <Star key={i} className="w-5 h-5 fill-primary text-primary" />
                     ))}
                   </div>
                   <blockquote className="text-lg leading-relaxed text-foreground/80">

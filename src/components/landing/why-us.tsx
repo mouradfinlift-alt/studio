@@ -2,27 +2,27 @@ import { Award, ShieldCheck, Cpu, Headphones, Gem } from "lucide-react";
 
 const reasons = [
   {
-    icon: <Award className="h-8 w-8 text-accent" />,
+    icon: <Award className="h-8 w-8 text-primary" />,
     title: "Expertise reconnue",
     description: "Des années d'expérience et une équipe d'experts qualifiés à votre service."
   },
   {
-    icon: <ShieldCheck className="h-8 w-8 text-accent" />,
+    icon: <ShieldCheck className="h-8 w-8 text-primary" />,
     title: "Sécurité avant tout",
     description: "Conformité aux normes de sécurité les plus rigoureuses pour une utilisation sans souci."
   },
   {
-    icon: <Cpu className="h-8 w-8 text-accent" />,
+    icon: <Cpu className="h-8 w-8 text-primary" />,
     title: "Innovation & Technologie",
     description: "À la pointe de la technologie pour des ascenseurs performants et éco-énergétiques."
   },
   {
-    icon: <Headphones className="h-8 w-8 text-accent" />,
+    icon: <Headphones className="h-8 w-8 text-primary" />,
     title: "Service client dédié",
     description: "Un accompagnement personnalisé et une réactivité optimale pour toutes vos demandes."
   },
   {
-    icon: <Gem className="h-8 w-8 text-accent" />,
+    icon: <Gem className="h-8 w-8 text-primary" />,
     title: "Qualité & Fiabilité",
     description: "Des matériaux de haute qualité pour des installations robustes et durables."
   }
@@ -41,7 +41,7 @@ export function WhyUs() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 max-w-7xl mx-auto">
           {reasons.map((reason) => (
             <div key={reason.title} className="flex flex-col items-center text-center space-y-3">
-              <div className="p-4 bg-accent/10 rounded-full">
+              <div className="p-4 bg-primary/10 rounded-full">
                 {reason.icon}
               </div>
               <h3 className="font-bold text-lg">{reason.title}</h3>

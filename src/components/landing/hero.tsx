@@ -24,7 +24,7 @@ export function Hero() {
           Qualité supérieure et innovation dans chaque ascension
         </h1>
         <p className="max-w-3xl mx-auto text-lg md:text-xl text-primary-foreground/90 drop-shadow-sm">
-          Chez Vertical Excellence, nous construisons le futur de la mobilité verticale. Votre partenaire de confiance pour des ascenseurs sûrs, efficaces et innovants.
+          Chez FINLIFT, nous construisons le futur de la mobilité verticale. Votre partenaire de confiance pour des ascenseurs sûrs, efficaces et innovants.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold shadow-lg">

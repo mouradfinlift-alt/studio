@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: "Vertical Excellence - L'excellence verticale à votre service",
+  title: "FINLIFT - L'excellence verticale à votre service",
   description: 'Votre partenaire de confiance pour des ascenseurs sûrs, efficaces et innovants.',
   keywords: "ascenseur, monte-charge, élévateur, maintenance ascenseur, réparation ascenseur, modernisation ascenseur, installation ascenseur, sécurité ascenseur, ascenseur PMR, ascenseur panoramique, dépannage ascenseur, entreprise ascenseur, installation vertical, mobilité verticale"
 };
