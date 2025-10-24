@@ -36,12 +36,12 @@ export function Services() {
         </div>
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {services.map((service) => (
-            <Card key={service.title} className="text-center flex flex-col items-center bg-secondary hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-2">
+            <Card key={service.title} className="text-center flex flex-col items-center bg-card hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-2">
               <CardHeader className="items-center pb-4">
                 <div className="p-4 bg-accent/10 rounded-full">
                   {service.icon}
                 </div>
-                <CardTitle className="mt-4 text-accent hover:underline cursor-pointer">{service.title}</CardTitle>
+                <CardTitle className="mt-4 text-accent-foreground hover:underline cursor-pointer">{service.title}</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">{service.description}</p>
