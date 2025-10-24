@@ -43,7 +43,7 @@ export function Blog() {
         </div>
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto">
           {blogPosts.map((post) => {
-            const image = PlaceHolderImages.find(img => img.id === post.id);
+            const image = PlaceHolderImages.find((img) => img.id === post.id);
             return (
               <Card key={post.id} className="overflow-hidden flex flex-col group hover:shadow-xl transition-shadow duration-300 bg-background">
                 {image && (
