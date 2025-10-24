@@ -16,8 +16,8 @@ export function Header() {
 
   const socialLinks = [
     { href: "https://www.facebook.com/finliftdz", label: "Facebook", icon: <Facebook className="h-5 w-5" /> },
-    { href: "https://www.linkedin.com/company/finlift/", label: "LinkedIn", icon: <Linkedin className="h-5 w-5" /> },
-    { href: "https://www.instagram.com/finlift_ascenseur/", label: "Instagram", icon: <Instagram className="h-5 w-5" /> },
+    { href: "https://www.linkedin.com/company/finlift-dz/", label: "LinkedIn", icon: <Linkedin className="h-5 w-5" /> },
+    { href: "https://www.instagram.com/finlift.dz/", label: "Instagram", icon: <Instagram className="h-5 w-5" /> },
   ];
 
   return (
