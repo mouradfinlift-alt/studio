@@ -1,3 +1,25 @@
+import { Header } from "@/components/landing/header";
+import { Hero } from "@/components/landing/hero";
+import { Services } from "@/components/landing/services";
+import { WhyUs } from "@/components/landing/why-us";
+import { Portfolio } from "@/components/landing/portfolio";
+import { Testimonials } from "@/components/landing/testimonials";
+import { Contact } from "@/components/landing/contact";
+import { Footer } from "@/components/landing/footer";
+
 export default function Home() {
-  return <></>;
+  return (
+    <div className="flex flex-col min-h-dvh bg-background">
+      <Header />
+      <main className="flex-grow">
+        <Hero />
+        <Services />
+        <WhyUs />
+        <Portfolio />
+        <Testimonials />
+        <Contact />
+      </main>
+      <Footer />
+    </div>
+  );
 }

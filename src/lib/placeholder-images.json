@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-elevator",
+      "description": "A modern, elegant elevator with sleek design.",
+      "imageUrl": "https://images.unsplash.com/photo-1621293947870-3d7d6001d2a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2Rlcm4lMjBlbGV2YXRvcnxlbnwwfHx8fDE3NjEzMDI0NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern elevator"
+    },
+    {
+      "id": "portfolio-residential",
+      "description": "A stylish residential elevator in a modern home.",
+      "imageUrl": "https://images.unsplash.com/photo-1758448721149-aa0ce8e1b2c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyZXNpZGVudGlhbCUyMGVsZXZhdG9yfGVufDB8fHx8MTc2MTMwMjQ2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "residential elevator"
+    },
+    {
+      "id": "portfolio-commercial",
+      "description": "A panoramic commercial elevator in a shopping mall.",
+      "imageUrl": "https://images.unsplash.com/photo-1648556558269-bd29c6e0c059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29tbWVyY2lhbCUyMGVsZXZhdG9yfGVufDB8fHx8MTc2MTMwMjQ2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "commercial elevator"
+    },
+    {
+      "id": "portfolio-panoramic",
+      "description": "A stunning panoramic elevator with a city view.",
+      "imageUrl": "https://images.unsplash.com/photo-1755934843500-8df01dd3d304?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwYW5vcmFtaWMlMjBlbGV2YXRvcnxlbnwwfHx8fDE3NjEzMDI0NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "panoramic elevator"
+    },
+    {
+      "id": "testimonial-client-1",
+      "description": "Portrait of a satisfied client.",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyMjc5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-client-2",
+      "description": "Portrait of another satisfied client.",
+      "imageUrl": "https://images.unsplash.com/photo-1557053908-4793c484d06f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MTI1ODc2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "contact-map",
+      "description": "A placeholder map showing company location.",
+      "imageUrl": "https://images.unsplash.com/photo-1581922819941-6ab31ab79afc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2MTE3NDExMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
+    }
+  ]
 }
