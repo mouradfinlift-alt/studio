@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "../ui/button";
-import { Menu } from "lucide-react";
+import { Facebook, Instagram, Linkedin, Menu } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger } from "../ui/sheet";
 
 export function Header() {
@@ -10,6 +10,12 @@ export function Header() {
     { href: "#pourquoi-nous", label: "Pourquoi Nous" },
     { href: "#realisations", label: "Réalisations" },
     { href: "#temoignages", label: "Témoignages" },
+  ];
+
+  const socialLinks = [
+    { href: "#", label: "Facebook", icon: <Facebook className="h-5 w-5" /> },
+    { href: "#", label: "LinkedIn", icon: <Linkedin className="h-5 w-5" /> },
+    { href: "#", label: "Instagram", icon: <Instagram className="h-5 w-5" /> },
   ];
 
   return (
@@ -27,6 +33,13 @@ export function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-4">
+            <div className="hidden sm:flex items-center gap-4">
+              {socialLinks.map(link => (
+                <Link key={link.label} href={link.href} className="text-muted-foreground hover:text-primary" prefetch={false} aria-label={link.label}>
+                  {link.icon}
+                </Link>
+              ))}
+            </div>
             <Button asChild className="hidden sm:flex">
                 <Link href="#contact" prefetch={false}>Contact</Link>
             </Button>
@@ -49,6 +62,13 @@ export function Header() {
                       {link.label}
                     </Link>
                   ))}
+                  <div className="flex gap-4 pt-4">
+                    {socialLinks.map(link => (
+                        <Link key={link.label} href={link.href} className="text-muted-foreground hover:text-primary" prefetch={false} aria-label={link.label}>
+                        {link.icon}
+                        </Link>
+                    ))}
+                   </div>
                   <Button asChild>
                     <Link href="#contact" prefetch={false}>Contact</Link>
                   </Button>
