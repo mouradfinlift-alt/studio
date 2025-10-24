@@ -1,8 +1,17 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "../ui/button";
+import { Menu } from "lucide-react";
+import { Sheet, SheetContent, SheetTrigger } from "../ui/sheet";
 
 export function Header() {
+  const navLinks = [
+    { href: "#services", label: "Services" },
+    { href: "#pourquoi-nous", label: "Pourquoi Nous" },
+    { href: "#realisations", label: "Réalisations" },
+    { href: "#temoignages", label: "Témoignages" },
+  ];
+
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto flex h-16 max-w-screen-2xl items-center justify-between px-4 md:px-6">
@@ -11,23 +20,41 @@ export function Header() {
           <span className="text-lg font-bold text-foreground">FINLIFT</span>
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
-          <Link href="#services" className="hover:text-primary transition-colors" prefetch={false}>
-            Services
-          </Link>
-          <Link href="#pourquoi-nous" className="hover:text-primary transition-colors" prefetch={false}>
-            Pourquoi Nous
-          </Link>
-          <Link href="#realisations" className="hover:text-primary transition-colors" prefetch={false}>
-            Réalisations
-          </Link>
-          <Link href="#temoignages" className="hover:text-primary transition-colors" prefetch={false}>
-            Témoignages
-          </Link>
+          {navLinks.map(link => (
+            <Link key={link.href} href={link.href} className="hover:text-primary transition-colors" prefetch={false}>
+              {link.label}
+            </Link>
+          ))}
         </nav>
         <div className="flex items-center gap-4">
-            <Button asChild>
+            <Button asChild className="hidden sm:flex">
                 <Link href="#contact" prefetch={false}>Contact</Link>
             </Button>
+            <Sheet>
+              <SheetTrigger asChild>
+                <Button variant="outline" size="icon" className="md:hidden">
+                  <Menu className="h-6 w-6" />
+                  <span className="sr-only">Ouvrir le menu</span>
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="right">
+                <div className="grid gap-4 py-6">
+                  {navLinks.map((link) => (
+                    <Link
+                      key={link.href}
+                      href={link.href}
+                      className="text-lg font-medium hover:text-primary transition-colors"
+                      prefetch={false}
+                    >
+                      {link.label}
+                    </Link>
+                  ))}
+                  <Button asChild>
+                    <Link href="#contact" prefetch={false}>Contact</Link>
+                  </Button>
+                </div>
+              </SheetContent>
+            </Sheet>
         </div>
       </div>
     </header>
