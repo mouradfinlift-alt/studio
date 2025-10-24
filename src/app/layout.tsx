@@ -5,8 +5,8 @@ import { Analytics } from '@vercel/analytics/react';
 
 export const metadata: Metadata = {
   title: "FINLIFT - L'excellence verticale à votre service",
-  description: 'Votre partenaire de confiance pour des ascenseurs sûrs, efficaces et innovants.',
-  keywords: "ascenseur, monte-charge, élévateur, maintenance ascenseur, réparation ascenseur, modernisation ascenseur, installation ascenseur, sécurité ascenseur, ascenseur PMR, ascenseur panoramique, dépannage ascenseur, entreprise ascenseur, installation vertical, mobilité verticale"
+  description: 'Votre partenaire de confiance pour des ascenseurs sûrs, efficaces et innovants en Algérie.',
+  keywords: "ascenseur, monte-charge, élévateur, maintenance ascenseur, réparation ascenseur, modernisation ascenseur, installation ascenseur, sécurité ascenseur, ascenseur PMR, ascenseur panoramique, dépannage ascenseur, entreprise ascenseur, installation vertical, mobilité verticale, ascenseur Algérie, ascensoriste Alger, maintenance ascenseur Alger, installation ascenseur Algérie, dépannage ascenseur Alger, entreprise ascenseur Algérie"
 };
 
 export default function RootLayout({
