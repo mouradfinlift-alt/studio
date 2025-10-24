@@ -23,7 +23,7 @@ const blogPosts = [
     imageHint: "elevator mechanism"
   },
   {
-    id: "blog-post-3",
+    id: "blog-post-luxury-design",
     category: "Design",
     title: "Tendances de design pour les cabines d'ascenseur de luxe",
     excerpt: "Inspirez-vous des dernières tendances en matière de matériaux, d'éclairage et de design pour des cabines uniques.",
