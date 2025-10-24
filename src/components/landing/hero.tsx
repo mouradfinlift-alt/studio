@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export function Hero() {
-  const heroImage = PlaceHolderImages.find(img => img.id === "hero-elevator");
+  const heroImage = PlaceHolderImages.find(img => img.id === "portfolio-residential");
 
   return (
     <section className="relative w-full h-[80vh] min-h-[600px] flex items-center justify-center text-white overflow-hidden">
