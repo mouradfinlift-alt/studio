@@ -28,7 +28,7 @@ export function Hero() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold shadow-lg">
-            <Link href="#contact" prefetch={false}>Demander un devis gratuit</Link>
+            <Link href="#contact" prefetch={false}>Devis Gratuit</Link>
           </Button>
           <Button asChild size="lg" variant="secondary" className="shadow-lg">
             <Link href="#services" prefetch={false}>Découvrir nos services</Link>
