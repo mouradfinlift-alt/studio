@@ -25,6 +25,32 @@ export function Contact() {
     form.reset();
   };
 
+  const contactDetails = [
+    {
+      icon: <Phone className="h-8 w-8 text-primary" />,
+      title: "Téléphone",
+      value: "028 00 60 31",
+      href: "tel:028006031",
+    },
+    {
+      icon: <Phone className="h-8 w-8 text-primary" />,
+      title: "Mobile",
+      value: "+213 770 541 341",
+      href: "tel:+213770541341",
+    },
+    {
+      icon: <Mail className="h-8 w-8 text-primary" />,
+      title: "Email",
+      value: "info@finlift.dz",
+      href: "mailto:info@finlift.dz",
+    },
+    {
+      icon: <MapPin className="h-8 w-8 text-primary" />,
+      title: "Adresse",
+      value: "Cite Driouche Bâtiment 12 Draria - Alger",
+    },
+  ];
+
   return (
     <section id="contact" className="py-12 md:py-24 bg-background">
       <div className="container mx-auto px-4 md:px-6">
@@ -65,40 +91,35 @@ export function Contact() {
             </CardContent>
           </Card>
           <div className="space-y-8">
-            <div className="space-y-4">
-              <h3 className="text-2xl font-bold">Nos coordonnées</h3>
-              <div className="space-y-3 text-lg">
-                <Link href="tel:028006031" className="flex items-center gap-3 hover:text-primary transition-colors">
-                  <Phone className="w-5 h-5 flex-shrink-0" />
-                  <span>028 00 60 31</span>
-                </Link>
-                <Link href="tel:+213770541341" className="flex items-center gap-3 hover:text-primary transition-colors">
-                  <Phone className="w-5 h-5 flex-shrink-0" />
-                  <span>+213 770 541 341</span>
-                </Link>
-                <Link href="tel:+213770074114" className="flex items-center gap-3 hover:text-primary transition-colors">
-                  <Phone className="w-5 h-5 flex-shrink-0" />
-                  <span>+213 770 074 114</span>
-                </Link>
-                <Link href="tel:+213770550509" className="flex items-center gap-3 hover:text-primary transition-colors">
-                  <Phone className="w-5 h-5 flex-shrink-0" />
-                  <span>+213 770 550 509</span>
-                </Link>
-                <Link href="mailto:info@finlift.dz" className="flex items-center gap-3 hover:text-primary transition-colors">
-                  <Mail className="w-5 h-5 flex-shrink-0" />
-                  <span>info@finlift.dz</span>
-                </Link>
-                <div className="flex items-start gap-3">
-                  <MapPin className="w-5 h-5 mt-1 flex-shrink-0" />
-                  <span>Cite Driouche Bâtiment 12 Draria - Alger</span>
-                </div>
+            <div>
+              <h3 className="text-2xl font-bold mb-6">Nos coordonnées</h3>
+              <div className="grid sm:grid-cols-2 gap-6">
+                {contactDetails.map((detail) => (
+                  <Card key={detail.title} className="bg-card">
+                    <CardContent className="p-6 flex flex-col items-center text-center gap-4">
+                      <div className="p-3 bg-primary/10 rounded-full">
+                        {detail.icon}
+                      </div>
+                      <div className="space-y-1">
+                        <h4 className="font-semibold text-lg">{detail.title}</h4>
+                        {detail.href ? (
+                           <Link href={detail.href} className="text-muted-foreground hover:text-primary transition-colors block break-words">
+                           {detail.value}
+                         </Link>
+                        ) : (
+                          <p className="text-muted-foreground break-words">{detail.value}</p>
+                        )}
+                      </div>
+                    </CardContent>
+                  </Card>
+                ))}
               </div>
             </div>
             <div className="rounded-lg overflow-hidden border shadow-lg">
                 <iframe
                     src="https://maps.google.com/maps?q=P263+VM%20Draria&t=&z=15&ie=UTF8&iwloc=&output=embed"
                     width="100%"
-                    height="450"
+                    height="350"
                     style={{ border: 0 }}
                     allowFullScreen={false}
                     loading="lazy"
