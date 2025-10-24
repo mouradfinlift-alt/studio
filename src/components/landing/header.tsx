@@ -9,13 +9,14 @@ export function Header() {
     { href: "#services", label: "Services" },
     { href: "#pourquoi-nous", label: "Pourquoi Nous" },
     { href: "#realisations", label: "Réalisations" },
+    { href: "#blog", label: "Blog" },
     { href: "#temoignages", label: "Témoignages" },
   ];
 
   const socialLinks = [
-    { href: "#", label: "Facebook", icon: <Facebook className="h-5 w-5" /> },
-    { href: "#", label: "LinkedIn", icon: <Linkedin className="h-5 w-5" /> },
-    { href: "#", label: "Instagram", icon: <Instagram className="h-5 w-5" /> },
+    { href: "https://www.facebook.com/Finliftascenseur", label: "Facebook", icon: <Facebook className="h-5 w-5" /> },
+    { href: "https://www.linkedin.com/company/finlift/", label: "LinkedIn", icon: <Linkedin className="h-5 w-5" /> },
+    { href: "https://www.instagram.com/finlift_ascenseur/", label: "Instagram", icon: <Instagram className="h-5 w-5" /> },
   ];
 
   return (
@@ -35,7 +36,7 @@ export function Header() {
         <div className="flex items-center gap-4">
             <div className="hidden sm:flex items-center gap-4">
               {socialLinks.map(link => (
-                <Link key={link.label} href={link.href} className="text-muted-foreground hover:text-primary" prefetch={false} aria-label={link.label}>
+                <Link key={link.label} href={link.href} className="text-muted-foreground hover:text-primary" prefetch={false} aria-label={link.label} target="_blank" rel="noopener noreferrer">
                   {link.icon}
                 </Link>
               ))}
@@ -64,7 +65,7 @@ export function Header() {
                   ))}
                   <div className="flex gap-4 pt-4">
                     {socialLinks.map(link => (
-                        <Link key={link.label} href={link.href} className="text-muted-foreground hover:text-primary" prefetch={false} aria-label={link.label}>
+                        <Link key={link.label} href={link.href} className="text-muted-foreground hover:text-primary" prefetch={false} aria-label={link.label} target="_blank" rel="noopener noreferrer">
                         {link.icon}
                         </Link>
                     ))}
