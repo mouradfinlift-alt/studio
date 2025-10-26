@@ -3,37 +3,37 @@
     {
       "id": "hero-elevator",
       "description": "A modern, elegant elevator with sleek design.",
-      "imageUrl": "https://images.unsplash.com/photo-1621293947870-3d7d6001d2a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2Rlcm4lMjBlbGV2YXRvcnxlbnwwfHx8fDE3NjEzMDI0NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1581452626532-699a71a0eba9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBlbGV2YXRvciUyMGludGVyaW9yfGVufDB8fHx8MTc2NDUzOTIzOHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "modern elevator"
     },
     {
       "id": "portfolio-residential",
       "description": "A stylish residential elevator in a modern home.",
-      "imageUrl": "https://images.unsplash.com/photo-1758448721149-aa0ce8e1b2c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyZXNpZGVudGlhbCUyMGVsZXZhdG9yfGVufDB8fHx8MTc2MTMwMjQ2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1616594039942-83664a706149?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZXNpZGVudGlhbCUyMGVsZXZhdG9yfGVufDB8fHx8MTc2MTMwMjQ2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "residential elevator"
     },
     {
       "id": "portfolio-commercial",
       "description": "A panoramic commercial elevator in a shopping mall.",
-      "imageUrl": "https://images.unsplash.com/photo-1648556558269-bd29c6e0c059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29tbWVyY2lhbCUyMGVsZXZhdG9yfGVufDB8fHx8MTc2MTMwMjQ2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "commercial elevator"
+      "imageUrl": "https://images.unsplash.com/photo-1521791055346-4155d8524d34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxlc2NhbGF0b3IlMjBpbiUyMHNob3BwaW5nJTIwbWFsbHxlbnwwfHx8fDE3NjQ1MzkyNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "commercial escalator"
     },
     {
       "id": "portfolio-panoramic",
       "description": "A stunning panoramic elevator with a city view.",
-      "imageUrl": "https://images.unsplash.com/photo-1755934843500-8df01dd3d304?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwYW5vcmFtaWMlMjBlbGV2YXRvcnxlbnwwfHx8fDE3NjEzMDI0NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600055140012-f463287534d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwYW5vcmFtaWMlMjBlbGV2YXRvcnxlbnwwfHx8fDE3NjEzMDI0NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "panoramic elevator"
     },
     {
       "id": "testimonial-client-1",
       "description": "Portrait of a satisfied client.",
-      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyMjc5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person portrait"
+      "imageUrl": "https://images.unsplash.com/photo-1557862921-37829c790f19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBpbiUyMHN1aXR8ZW58MHx8fHwxNzY0NTM5MzA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man suit"
     },
     {
       "id": "testimonial-client-2",
       "description": "Portrait of another satisfied client.",
-      "imageUrl": "https://images.unsplash.com/photo-1557053908-4793c484d06f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MTI1ODc2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDUzOTMzNXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "woman portrait"
     },
     {
@@ -45,20 +45,20 @@
     {
       "id": "blog-post-1",
       "description": "Man interacting with a futuristic elevator interface.",
-      "imageUrl": "https://images.unsplash.com/photo-1554052055-1013f2570185?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmdXR1cmlzdGljJTIwZWxldmF0b3J8ZW58MHx8fHwxNzYxMzA3NzgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "futuristic elevator"
+      "imageUrl": "https://images.unsplash.com/photo-1520253835593-1a44a7a85d9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWFydCUyMGVsZXZhdG9yfGVufDB8fHx8MTc2NDUzOTM2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart elevator"
     },
     {
       "id": "blog-post-2",
       "description": "Close-up on the gears and mechanism of an elevator.",
-      "imageUrl": "https://images.unsplash.com/photo-1543593450-4faaab9a0f6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbGV2YXRvciUyMG1lY2hhbmlzbXxlbnwwfHx8fDE3NjEzMDc3ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "elevator mechanism"
+      "imageUrl": "https://images.unsplash.com/photo-1629733039603-5e8557b77947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbGV2YXRvciUyMHNlY3VyaXR5fGVufDB8fHx8MTc2NDUzOTQwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elevator security"
     },
     {
       "id": "blog-post-luxury-design",
       "description": "Interior of a luxurious elevator with gold accents.",
-      "imageUrl": "https://images.unsplash.com/photo-1588194634289-424a49c6f21a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBlbGV2YXRvciUyMGludGVyaW9yfGVufDB8fHx8MTc2MzkzMDQ5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "luxury elevator interior"
+      "imageUrl": "https://images.unsplash.com/photo-1631049354009-3a339a5c8e3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnb2xkZW4lMjBlbGV2YXRvcnxlbnwwfHx8fDE3NjQ1Mzk0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "golden elevator"
     }
   ]
 }
