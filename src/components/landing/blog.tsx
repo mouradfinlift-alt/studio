@@ -78,8 +78,8 @@ export function Blog() {
           })}
         </div>
         <div className="text-center mt-12">
-          <Button asChild variant="outline">
-            <Link href="#" prefetch={false}>Voir tous les articles</Link>
+          <Button asChild>
+            <Link href="#contact" prefetch={false}>Devis gratuit</Link>
           </Button>
         </div>
       </div>
